@@ -19,4 +19,7 @@ services:
       - OBS_ADMIN_PORT=
       - OBS_USE_HTTPS=
       - OBS_USE_NEO=
+      - API_BASIC_AUTH_ENABLED=false
+      - API_BASIC_AUTH_USERNAME=
+      - API_BASIC_AUTH_PASSWORD=
     command:  ["gunicorn", "autoapp:app", "-b", "0.0.0.0:5000", "-w", "4", "--threads=3"]

@@ -1,6 +1,10 @@
 Unreleased
 ==========
 
+0.3.8 (2026-12-08)
+==================
+- Add option to enable basic auth in rest api
+
 0.3.7 (2025-08-07)
 ==================
 - Change variable type in endpoint presign to path
