@@ -1,9 +1,11 @@
 from flask import Blueprint
 from flask_restful import Api
+from obs.api.app.middlewares import basic_auth_guard
 from .storage import *
 from .admin import *
 
 api_blueprint = Blueprint("api", __name__, url_prefix="/api")
+api_blueprint.before_request(basic_auth_guard)
 api = Api(api_blueprint)
 
 api.add_resource(bucket_api, "/storage/bucket/<bucket_name>")
